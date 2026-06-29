@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MásTurnos – Gestión de turnos para tu clínica</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Mukta+Vaani:wght@300;400;600;700&family=PT+Sans+Caption:wght@400;700&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar navbar-expand-lg navbar-light sticky-top" id="navbar">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <span class="brand-plus">+</span>MásTurnos
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#beneficios">Beneficios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#funciones">Funciones</a></li>
+          <li class="nav-item"><a class="nav-link" href="#planes">Planes</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faqs">FAQs</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+          <li class="nav-item ms-lg-3">
+            <a class="btn btn-demo" href="#contacto">Obtener Demo</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="inicio" class="hero-section">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 hero-text">
+          <h1 class="hero-title">
+            Más organización para tu clínica. Más tiempo para tus pacientes.
+          </h1>
+          <p class="hero-subtitle">
+            La solución digital todo en uno que simplifica la reserva, modificación y cancelación de turnos. Empezá a gestionar tu centro de salud de forma inteligente.
+          </p>
+          <a href="#contacto" class="btn btn-hero">Solicitar Demo</a>
+        </div>
+        <div class="col-lg-6 hero-image-col d-flex justify-content-center align-items-center">
+          <div class="hero-img-placeholder">
+            <img src="image/doctora_hero.png" alt="Profesional de salud usando MásTurnos" class="img-fluid rounded-3" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== BENEFICIOS ===================== -->
+  <section id="beneficios" class="beneficios-section">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="section-title-dark">Resultados <span class="highlight-teal">reales</span> para tu centro de salud</h2>
+        <p class="section-subtitle-dark">Descubrí cómo MásTurnos mejora la eficiencia de tu equipo y la experiencia de tus pacientes desde el primer día.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-sm-6 col-lg-3">
+          <div class="beneficio-card h-100">
+            <div class="beneficio-icon"><i class="bi bi-clock-history"></i></div>
+            <h5 class="beneficio-title">Ahorro de tiempo operativo</h5>
+            <p class="beneficio-text">Liberá a tu equipo de recepción de interminables llamadas cruzadas y mensajes de WhatsApp. Automatizá la gestión diaria y enfocate en brindar una mejor atención presencial.</p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="beneficio-card h-100">
+            <div class="beneficio-icon"><i class="bi bi-graph-down-arrow"></i></div>
+            <h5 class="beneficio-title">Reducción del ausentismo</h5>
+            <p class="beneficio-text">Minimizá los turnos perdidos y optimizá tu rentabilidad. Al mantener a los pacientes informados y recordarles sus citas a tiempo, asegurás que la agenda del profesional se cumpla.</p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="beneficio-card h-100">
+            <div class="beneficio-icon"><i class="bi bi-emoji-smile"></i></div>
+            <h5 class="beneficio-title">Pacientes más felices</h5>
+            <p class="beneficio-text">Ofrecé una experiencia de atención moderna y sin fricciones. Tus pacientes valorarán la independencia de poder reservar, modificar o cancelar sus turnos en segundos, desde su propio celular.</p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="beneficio-card h-100">
+            <div class="beneficio-icon"><i class="bi bi-sliders2"></i></div>
+            <h5 class="beneficio-title">Control total sin estrés</h5>
+            <p class="beneficio-text">Olvidate de los errores de tipeo, las dobles reservas en papel y los huecos en la agenda. Obtené visibilidad completa y tranquilidad con un sistema ordenado que trabaja por vos.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FUNCIONES ===================== -->
+  <section id="funciones" class="funciones-section">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="section-title-light">Todo lo que necesitás para <span class="highlight-blue">optimizar</span> tu consultorio</h2>
+        <p class="section-subtitle-light">Herramientas pensadas para simplificar el día a día de médicos, recepcionistas y pacientes.</p>
+      </div>
+
+      <!-- Tabs de funciones -->
+      <div class="row g-4 align-items-start">
+        <div class="col-lg-4">
+          <div class="funciones-nav" id="funcionesNav">
+            <div class="funcion-tab active" data-target="tab-recordatorios">Recordatorios Automáticos</div>
+            <div class="funcion-tab" data-target="tab-agenda">Agenda Centralizada</div>
+            <div class="funcion-tab" data-target="tab-autogestion">Autogestión 24/7</div>
+            <div class="funcion-tab" data-target="tab-reprogramacion">Reprogramación Simple</div>
+            <div class="funcion-tab" data-target="tab-multidispositivo">Multi-dispositivo</div>
+            <div class="funcion-tab" data-target="tab-seguridad">Seguridad de Información</div>
+          </div>
+        </div>
+        <div class="col-lg-8">
+          <!-- Panel: Recordatorios -->
+          <div class="funcion-panel active" id="tab-recordatorios">
+            <div class="funcion-panel-inner">
+              <div class="funcion-img-wrapper">
+                <img src="image/recordatorios_automaticos.jpg" alt="Recordatorios automáticos" class="funcion-img" />
+              </div>
+              <div class="funcion-panel-text-wrapper">
+                <h4 class="funcion-panel-title">Recordatorios Automáticos</h4>
+                <p class="funcion-panel-text">El sistema envía notificaciones automáticas por email o WhatsApp a los pacientes antes de su turno, reduciendo drásticamente las ausencias.</p>
+              </div>
+            </div>
+          </div>
+          <!-- Panel: Agenda -->
+          <div class="funcion-panel" id="tab-agenda">
+            <div class="funcion-panel-inner">
+              <div class="funcion-img-wrapper">
+                <img src="image/agenda_centralizada.jpg" alt="Agenda centralizada" class="funcion-img" />
+              </div>
+              <div class="funcion-panel-text-wrapper">
+                <h4 class="funcion-panel-title">Agenda Centralizada</h4>
+                <p class="funcion-panel-text">Visualizá y administrá todos los horarios, sobreturnos y cancelaciones desde un único panel inteligente, fácil de usar para todo el equipo.</p>
+              </div>
+            </div>
+          </div>
+          <!-- Panel: Autogestión -->
+          <div class="funcion-panel" id="tab-autogestion">
+            <div class="funcion-panel-inner">
+              <div class="funcion-img-wrapper">
+                <img src="image/autogestion_247.jpg" alt="Autogestión 24/7" class="funcion-img" />
+              </div>
+              <div class="funcion-panel-text-wrapper">
+                <h4 class="funcion-panel-title">Autogestión 24/7</h4>
+                <p class="funcion-panel-text">Tus pacientes pueden consultar disponibilidad y reservar su turno en cualquier momento del día, sin depender del horario de atención telefónica.</p>
+              </div>
+            </div>
+          </div>
+          <!-- Panel: Reprogramación -->
+          <div class="funcion-panel" id="tab-reprogramacion">
+            <div class="funcion-panel-inner">
+              <div class="funcion-img-wrapper">
+                <img src="image/reprogramacion_simple.jpg" alt="Reprogramación simple" class="funcion-img" />
+              </div>
+              <div class="funcion-panel-text-wrapper">
+                <h4 class="funcion-panel-title">Reprogramación Simple</h4>
+                <p class="funcion-panel-text">Cambiar o cancelar un turno ahora toma un solo clic. La disponibilidad se actualiza en tiempo real para que otro paciente pueda aprovechar ese espacio.</p>
+              </div>
+            </div>
+          </div>
+          <!-- Panel: Multi-dispositivo -->
+          <div class="funcion-panel" id="tab-multidispositivo">
+            <div class="funcion-panel-inner">
+              <div class="funcion-img-wrapper">
+                <img src="image/multi-dispositivo.jpg" alt="Multi-dispositivo" class="funcion-img" />
+              </div>
+              <div class="funcion-panel-text-wrapper">
+                <h4 class="funcion-panel-title">Multi-dispositivo</h4>
+                <p class="funcion-panel-text">Accedé a tu agenda desde la computadora de la clínica, tu tablet o tu celular. Todo sincronizado al instante y respaldado bajo las más altas medidas de seguridad.</p>
+              </div>
+            </div>
+          </div>
+          <!-- Panel: Seguridad -->
+          <div class="funcion-panel" id="tab-seguridad">
+            <div class="funcion-panel-inner">
+              <div class="funcion-img-wrapper">
+                <img src="image/seguridad_datos.jpg" alt="Seguridad de información" class="funcion-img" />
+              </div>
+              <div class="funcion-panel-text-wrapper">
+                <h4 class="funcion-panel-title">Seguridad de Información</h4>
+                <p class="funcion-panel-text">La información de tu consultorio y los datos de tus pacientes están encriptados y respaldados bajo los más altos estándares de seguridad.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PLANES ===================== -->
+  <section id="planes" class="planes-section">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="section-title-light">Planes <span class="highlight-blue">diseñados</span> para el tamaño de tu equipo</h2>
+        <p class="section-subtitle-light">Empezá gratis y escalá a medida que tu centro de salud crece. Sin contratos obligatorios.</p>
+      </div>
+
+      <div class="row g-4 justify-content-center align-items-stretch">
+        <!-- Plan Gratuito -->
+        <div class="col-md-6 col-lg-4">
+          <div class="plan-card h-100">
+            <div class="plan-label">Plan Médico Independiente</div>
+            <div class="plan-price">$0</div>
+            <ul class="plan-features">
+              <li><i class="bi bi-check-lg"></i> 1 Profesional / Agenda</li>
+              <li><i class="bi bi-check-lg"></i> Gestión de turnos ilimitada</li>
+              <li><i class="bi bi-check-lg"></i> Recordatorios por Email</li>
+              <li><i class="bi bi-check-lg"></i> Soporte por correo</li>
+            </ul>
+            <a href="#contacto" class="btn btn-plan-outline w-100">Empezar gratis</a>
+          </div>
+        </div>
+
+        <!-- Plan Recomendado -->
+        <div class="col-md-6 col-lg-4">
+          <div class="plan-card plan-card--featured h-100">
+            <div class="plan-badge-recommended">RECOMENDADO</div>
+            <div class="plan-label">Plan Consultorio</div>
+            <div class="plan-price">$50<span>/mes</span></div>
+            <ul class="plan-features">
+              <li><i class="bi bi-check-lg"></i> Hasta 5 Profesionales</li>
+              <li><i class="bi bi-check-lg"></i> Autogestión de pacientes 24/7</li>
+              <li><i class="bi bi-check-lg"></i> Recordatorios por WhatsApp</li>
+              <li><i class="bi bi-check-lg"></i> Soporte prioritario</li>
+            </ul>
+            <a href="#contacto" class="btn btn-plan-primary w-100">Solicitar demo</a>
+          </div>
+        </div>
+
+        <!-- Plan Clínica -->
+        <div class="col-md-6 col-lg-4">
+          <div class="plan-card h-100">
+            <div class="plan-label">Plan Clínica</div>
+            <div class="plan-price plan-price--custom">Precio a medida</div>
+            <ul class="plan-features">
+              <li><i class="bi bi-check-lg"></i> Profesionales ilimitados</li>
+              <li><i class="bi bi-check-lg"></i> Múltiples sucursales</li>
+              <li><i class="bi bi-check-lg"></i> Roles y permisos avanzados</li>
+              <li><i class="bi bi-check-lg"></i> Soporte técnico 24/7</li>
+            </ul>
+            <a href="#contacto" class="btn btn-plan-outline w-100">Contactar ventas</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FAQs ===================== -->
+  <section id="faqs" class="faqs-section">
+    <div class="container">
+      <div class="row align-items-start g-5">
+        <div class="col-lg-4">
+          <h2 class="faqs-title">¿No encontraste lo que buscabas?</h2>
+          <p class="faqs-subtitle">Aquí algunas de las preguntas frecuentes de nuestros usuarios</p>
+        </div>
+        <div class="col-lg-8">
+          <div class="accordion accordion-flush" id="faqAccordion">
+
+            <div class="accordion-item faq-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed faq-btn" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                  ¿Cómo se envían los recordatorios automáticos?
+                </button>
+              </h2>
+              <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body faq-body">
+                  El sistema se conecta de forma automatizada para enviar notificaciones vía WhatsApp o correo electrónico al paciente 24 o 48 horas antes de su cita. El paciente puede confirmar o cancelar con un solo clic, actualizando tu agenda al instante.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item faq-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed faq-btn" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                  ¿Tengo que instalar algún software en mi computadora?
+                </button>
+              </h2>
+              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body faq-body">
+                  No, para nada. MásTurnos es una plataforma 100% en la nube (SaaS). Podés acceder de forma segura desde cualquier navegador web en tu computadora, tablet o celular, sin necesidad de instalaciones ni servidores locales.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item faq-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed faq-btn" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                  ¿Qué pasa si quiero cambiar de plan o cancelar el servicio?
+                </button>
+              </h2>
+              <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body faq-body">
+                  Podés subir o bajar de plan en cualquier momento desde la configuración de tu cuenta según las necesidades de tu consultorio. No exigimos contratos de permanencia obligatorios, por lo que sos libre de cancelar cuando quieras.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item faq-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed faq-btn" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                  ¿Los datos médicos de mis pacientes están protegidos?
+                </button>
+              </h2>
+              <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body faq-body">
+                  Totalmente. La seguridad es nuestra prioridad. Toda la información de las historias clínicas y agendas está encriptada bajo protocolos de seguridad SSL y realizamos copias de seguridad automáticas diariamente en servidores de alta confianza.
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACTO ===================== -->
+  <section id="contacto" class="contacto-section">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <div class="contacto-form-wrapper">
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <input type="text" class="form-control contacto-input" placeholder="Nombre" />
+              </div>
+              <div class="col-sm-6">
+                <input type="text" class="form-control contacto-input" placeholder="Apellido" />
+              </div>
+              <div class="col-sm-6">
+                <input type="email" class="form-control contacto-input" placeholder="Correo Electrónico" />
+              </div>
+              <div class="col-sm-6">
+                <input type="text" class="form-control contacto-input" placeholder="Nombre del Consultorio/Clínica" />
+              </div>
+              <div class="col-12">
+                <textarea class="form-control contacto-input" rows="5" placeholder="Mensaje o Consulta..."></textarea>
+              </div>
+              <div class="col-12">
+                <button class="btn btn-contacto-submit">Solicitar demostración</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 contacto-text">
+          <h2 class="contacto-title">¿Listo para modernizar tu consultorio?</h2>
+          <p class="contacto-subtitle">Dejanos tus datos y nuestro equipo se va a comunicar con vos para coordinar una demostración gratuita de MásTurnos. Descubrí cómo podemos adaptar la plataforma a las necesidades de tu centro de salud.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer-section">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="footer-brand">
+            <span class="brand-plus">+</span>MásTurnos
+          </div>
+          <p class="footer-tagline">Gestión de turnos más simple, más rápida y más segura.</p>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <h6 class="footer-heading">Navegación</h6>
+          <ul class="footer-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#beneficios">Beneficios</a></li>
+            <li><a href="#funciones">Funciones</a></li>
+            <li><a href="#planes">Planes</a></li>
+            <li><a href="#faqs">FAQs</a></li>
+          </ul>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <h6 class="footer-heading">Redes Sociales</h6>
+          <div class="footer-social">
+            <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="social-icon"><i class="bi bi-twitter-x"></i></a>
+          </div>
+        </div>
+      </div>
+      <hr class="footer-divider" />
+      <p class="footer-copy text-center">© 2026 MásTurnos. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Funciones tabs -->
+  <script>
+    document.querySelectorAll('.funcion-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.funcion-tab').forEach(t => t.classList.remove('active'));
+        document.querySelectorAll('.funcion-panel').forEach(p => p.classList.remove('active'));
+        tab.classList.add('active');
+        document.getElementById(tab.dataset.target).classList.add('active');
+      });
+    });
+  </script>
+
+</body>
+</html>
